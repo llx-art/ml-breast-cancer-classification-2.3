@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>乳腺癌良/恶性肿瘤分类检测系统 v2.0</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- ========== 顶部导航栏 ========== -->
+<header class="navbar">
+  <div class="nav-brand">
+    <span class="logo-icon">🔬</span>
+    <span class="logo-text">BreastCancer Classifier</span>
+    <span class="version-badge">v2.0</span>
+  </div>
+  <div class="nav-subtitle">威斯康辛州乳腺癌良/恶性肿瘤二分类检测系统</div>
+</header>
+
+<!-- ========== 主布局 ========== -->
+<main class="container">
+
+  <!-- ===== 左侧面板：输入区 ===== -->
+  <section class="panel panel-left">
+
+    <!-- 模型选择 -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-icon">🧠</span> 模型选择
+        <button id="btn-refresh-models" class="btn-icon" title="刷新模型列表">🔄</button>
+      </div>
+      <div class="card-body">
+        <div class="model-select-row">
+          <select id="model-select" class="select-model">
+            <option value="">-- 加载中 --</option>
+          </select>
+        </div>
+        <div id="model-info" class="model-info">
+          <div class="skeleton-line"></div>
+          <div class="skeleton-line short"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 数据输入方式切换 -->
+    <div class="card">
+      <div class="card-header">
+        <span class="card-icon">📂</span> 数据输入
+      </div>
+      <div class="card-body">
+        <div class="tab-bar">
+          <button class="tab-btn active" data-tab="upload">📄 CSV上传</button>
+          <button class="tab-btn" data-tab="sample">🎲 随机样本</button>
+          <button class="tab-btn" data-tab="manual">✏️ 手动输入</button>
+          <button class="tab-btn" data-tab="batch">📊 批量预测</button>
+        </div>
+
+        <!-- CSV 上传 -->
+        <div id="tab-upload" class="tab-content active">
+          <div class="upload-zone" id="upload-zone">
+            <div class="upload-icon">📁</div>
+            <p>拖拽 CSV 文件到此处，或点击选择</p>
+            <p class="upload-hint">支持单行/多行特征数据 (30 个数值特征)</p>
+            <input type="file" id="file-input" accept=".csv" hidden>
+          </div>
+          <div id="file-preview" class="file-preview hidden">
+            <span id="file-name"></span>
+            <button id="clear-file" class="btn-small btn-danger">✕</button>
+          </div>
+        </div>
+
+        <!-- 随机样本 -->
+        <div id="tab-sample" class="tab-content">
+          <button id="btn-load-sample" class="btn btn-primary">🔄 加载随机测试样本</button>
+          <div id="sample-info" class="sample-info hidden">
+            <p><strong>样本编号:</strong> <span id="sample-idx"></span></p>
+            <p><strong>真实标签:</strong> <span id="sample-label"></span></p>
+          </div>
+        </div>
+
+        <!-- 手动输入 -->
+        <div id="tab-manual" class="tab-content">
+          <p class="hint-text">请输入 30 个特征值（用逗号或空格分隔）</p>
+          <textarea id="manual-input" rows="4" placeholder="例: 14.2, 20.3, 92.5, 650.1, 0.098, ..."></textarea>
+          <div class="feature-list" id="feature-list"></div>
+        </div>
+
+        <!-- 批量预测 -->
+        <div id="tab-batch" class="tab-content">
+          <p class="hint-text">上传包含多个样本的 CSV 文件进行批量预测</p>
+          <div class="upload-zone" id="batch-upload-zone">
+            <div class="upload-icon">📊</div>
+            <p>拖拽 CSV 文件到此处 (每行一个样本)</p>
+            <input type="file" id="batch-file-input" accept=".csv" hidden>
+          </div>
+          <div id="batch-file-preview" class="file-preview hidden">
+            <span id="batch-file-name"></span>
+            <button id="clear-batch-file" class="btn-small btn-danger">✕</button>
+          </div>
+          <div id="batch-sample-count" class="text-muted" style="margin-top:8px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 执行按钮 -->
+    <button id="btn-predict" class="btn btn-predict" disabled>
+      🔍 开始检测
+    </button>
+    <button id="btn-batch-predict" class="btn btn-predict hidden" disabled>
+      🔍 批量检测
+    </button>
+
+    <!-- 特征热力图 -->
+    <div class="card" id="feature-heatmap-card" style="display:none;">
+      <div class="card-header">
+        <span class="card-icon">🔥</span> 特征热力图
+      </div>
+      <div class="card-body">
+        <canvas id="feature-heatmap" width="280" height="400"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 右侧面板：结果区 ===== -->
+  <section class="panel panel-right">
+
+    <!-- Tab 切换 -->
+    <div class="tab-bar">
+      <button class="tab-btn active" data-result-tab="single">📋 预测结果</button>
+      <button class="tab-btn" data-result-tab="compare">📊 模型对比</button>
+      <button class="tab-btn" data-result-tab="roc">📈 ROC曲线</button>
+      <button class="tab-btn" data-result-tab="history">📜 历史记录</button>
+      <button class="tab-btn" data-result-tab="viz">🖼️ 可视化</button>
+    </div>
+
+    <!-- ====== 单个预测结果 ====== -->
+    <div id="result-tab-single" class="result-tab-content active">
+
+      <div class="card" id="result-card" style="display:none;">
+        <div class="card-header"><span class="card-icon">📋</span> 检测结果</div>
+        <div class="card-body">
+          <div class="result-badge" id="result-badge">
+            <span class="result-icon" id="result-icon"></span>
+            <span class="result-label" id="result-label"></span>
+          </div>
+          <div class="result-details">
+            <div class="detail-row">
+              <span class="detail-key">模型名称</span>
+              <span class="detail-value" id="res-model"></span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-key">置信度</span>
+              <span class="detail-value" id="res-confidence"></span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-key">恶性概率</span>
+              <span class="detail-value" id="res-proba-malignant"></span>
+            </div>
+            <div class="detail-row">
+              <span class="detail-key">良性概率</span>
+              <span class="detail-value" id="res-proba-benign"></span>
+            </div>
+          </div>
+
+          <!-- 输入/输出图片：并排展示 -->
+          <div class="result-images-row">
+            <div class="result-image-box">
+              <div class="result-image-title">📥 输入特征热力图</div>
+              <canvas id="result-input-chart" height="300"></canvas>
+            </div>
+            <div class="result-image-box">
+              <div class="result-image-title">📤 预测概率分布</div>
+              <canvas id="result-output-chart" height="300"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+          <div class="prob-bar-container">
+            <div class="prob-bar">
+              <div class="prob-fill malignant" id="prob-malignant-fill"></div>
+            </div>
+            <div class="prob-labels"><span>恶性</span><span>良性</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 概率分布图 -->
+      <div class="card" id="prob-chart-card" style="display:none;">
+        <div class="card-header"><span class="card-icon">📈</span> 预测概率分布</div>
+        <div class="card-body">
+          <canvas id="prob-chart" width="300" height="250"></canvas>
+        </div>
+      </div>
+
+      <!-- 模型性能指标 -->
+      <div class="card" id="metrics-card" style="display:none;">
+        <div class="card-header"><span class="card-icon">📊</span> 模型性能指标</div>
+        <div class="card-body">
+          <div class="metrics-grid" id="metrics-grid"></div>
+          <canvas id="metrics-radar" width="300" height="300"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====== 模型对比 ====== -->
+    <div id="result-tab-compare" class="result-tab-content">
+      <div class="card">
+        <div class="card-header"><span class="card-icon">📊</span> 模型性能对比</div>
+        <div class="card-body">
+          <div class="compare-controls">
+            <label>排序指标:
+              <select id="compare-metric">
+                <option value="测试准确率">测试准确率</option>
+                <option value="测试F1值">测试F1值</option>
+                <option value="测试AUC">测试AUC</option>
+                <option value="训练时间(s)">训练时间</option>
+              </select>
+            </label>
+          </div>
+          <canvas id="compare-chart" width="400" height="300"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====== ROC 曲线 ====== -->
+    <div id="result-tab-roc" class="result-tab-content">
+      <div class="card">
+        <div class="card-header"><span class="card-icon">📈</span> ROC 曲线对比</div>
+        <div class="card-body">
+          <p class="hint-text">需要先执行一次预测来加载模型数据</p>
+          <canvas id="roc-chart" width="400" height="350"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====== 历史记录 ====== -->
+    <div id="result-tab-history" class="result-tab-content">
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">📜</span> 预测历史
+          <button id="btn-clear-history" class="btn-small btn-danger" style="margin-left:auto;">清空</button>
+        </div>
+        <div class="card-body">
+          <div id="history-list">
+            <p class="text-muted">暂无预测记录</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====== 可视化图片 ====== -->
+    <div id="result-tab-viz" class="result-tab-content">
+      <div class="card">
+        <div class="card-header">
+          <span class="card-icon">🖼️</span> 可视化图表
+          <button id="btn-load-viz" class="btn-small btn-primary" style="margin-left:auto;">加载</button>
+        </div>
+        <div class="card-body">
+          <div id="viz-gallery" class="viz-gallery">
+            <p class="text-muted">点击"加载"获取可视化图表</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 批量结果表格 -->
+    <div class="card" id="batch-result-card" style="display:none;">
+      <div class="card-header"><span class="card-icon">📊</span> 批量预测结果</div>
+      <div class="card-body">
+        <div id="batch-summary"></div>
+        <div class="table-scroll">
+          <table id="batch-table" class="batch-table">
+            <thead><tr><th>#</th><th>预测</th><th>置信度</th><th>恶性概率</th><th>良性概率</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========== 底部 ========== -->
+<footer class="footer">
+  <p>机器学习大作业 2.3 — 威斯康辛州乳腺癌良/恶性肿瘤分类 | PyCharm Project v2.0</p>
+  <p>算法: Logistic Regression · KNN · SVM · Random Forest · GBDT · Naive Bayes · XGBoost · LightGBM · MLP · DNN</p>
+</footer>
+
+<!-- Toast 提示 -->
+<div id="toast" class="toast hidden"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

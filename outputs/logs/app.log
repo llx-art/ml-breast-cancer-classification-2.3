@@ -1,0 +1,292 @@
+[2026-06-08 12:59:20] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 12:59:22] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 12:59:22] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 12:59:22] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:03:45] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:03:48] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:03:48] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:03:48] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:04:07] [INFO   ] [app] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:04:10] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:04:10] [INFO   ] [app]   已加载 10 个模型
+[2026-06-08 13:04:10] [INFO   ] [app] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:04:10] [INFO   ] [app]   已加载 10 个模型
+[2026-06-08 13:04:33] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:04:35] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:04:35] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:04:35] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:04:44] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:04:46] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:04:46] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:04:46] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:04:55] [INFO   ] [app] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:04:58] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:04:58] [INFO   ] [app]   已加载 10 个模型
+[2026-06-08 13:05:26] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:05:27] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:05:28] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:05:28] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:05:33] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:05:35] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:05:35] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:05:35] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:05:58] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:06:00] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:06:00] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:06:00] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:06:03] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:06:05] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:06:05] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:06:05] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:06:08] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:06:10] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:06:10] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:06:10] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:06:17] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:06:19] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:06:19] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:06:19] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:06:23] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:06:25] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:06:25] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:06:25] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:06:31] [INFO   ] [app] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:06:33] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:06:33] [INFO   ] [app]   已加载 10 个模型
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader] 威斯康辛州乳腺癌数据集加载完成
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader]   样本总数: 569 | 特征数量: 30
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader]   类别分布: 恶性=212, 良性=357 (恶性占比: 37.3%)
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader] 威斯康辛州乳腺癌数据集加载完成
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader]   样本总数: 569 | 特征数量: 30
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader]   类别分布: 恶性=212, 良性=357 (恶性占比: 37.3%)
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader] 威斯康辛州乳腺癌数据集加载完成
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader]   样本总数: 569 | 特征数量: 30
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader]   类别分布: 恶性=212, 良性=357 (恶性占比: 37.3%)
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader] 数据划分完成: test_size=0.2, stratify=True
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader]   训练集: 455 样本 | 测试集: 114 样本
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader] 数据划分完成: test_size=0.2, stratify=True
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader]   训练集: 455 样本 | 测试集: 114 样本
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader] [预处理] standard 标准化完成
+[2026-06-08 13:06:33] [INFO   ] [src.data_loader] [预处理] standard 标准化完成
+[2026-06-08 13:06:33] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 13:06:33] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 13:06:33] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.00s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.02s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.01s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.01s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [随机森林 (RF)] 训练完成 (0.12s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 13:06:35] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.00s)
+[2026-06-08 13:06:36] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 13:06:36] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
+[2026-06-08 13:16:32] [INFO   ] [app] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:16:34] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:16:35] [INFO   ] [app]   已加载 10 个模型
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader] 威斯康辛州乳腺癌数据集加载完成
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader]   样本总数: 569 | 特征数量: 30
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader]   类别分布: 恶性=212, 良性=357 (恶性占比: 37.3%)
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader] 威斯康辛州乳腺癌数据集加载完成
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader]   样本总数: 569 | 特征数量: 30
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader]   类别分布: 恶性=212, 良性=357 (恶性占比: 37.3%)
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader] 威斯康辛州乳腺癌数据集加载完成
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader]   样本总数: 569 | 特征数量: 30
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader]   类别分布: 恶性=212, 良性=357 (恶性占比: 37.3%)
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader] 数据划分完成: test_size=0.2, stratify=True
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader]   训练集: 455 样本 | 测试集: 114 样本
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader] 数据划分完成: test_size=0.2, stratify=True
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader]   训练集: 455 样本 | 测试集: 114 样本
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader] [预处理] standard 标准化完成
+[2026-06-08 13:16:35] [INFO   ] [src.data_loader] [预处理] standard 标准化完成
+[2026-06-08 13:16:35] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 13:16:35] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 13:16:35] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.00s)
+[2026-06-08 13:16:36] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 13:16:36] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.00s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.00s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [随机森林 (RF)] 训练完成 (0.11s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.00s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 13:16:37] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
+[2026-06-08 13:18:31] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:18:33] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:18:33] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:18:34] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:18:36] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:18:36] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:18:36] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:22:12] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:22:14] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:22:14] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:22:16] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:22:17] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:22:18] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:22:18] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:29:41] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:29:43] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:29:43] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:29:45] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:29:46] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:29:47] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:29:47] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:31:38] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:31:40] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:31:40] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:31:41] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:31:43] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:31:43] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:31:43] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:32:56] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:32:56] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:32:58] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:32:58] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:32:58] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:32:58] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:32:58] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:32:58] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:33:05] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:33:07] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:33:07] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:33:09] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:33:11] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:33:11] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:33:11] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:33:29] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:33:31] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:33:31] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:33:31] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:33:34] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:33:36] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:33:36] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:33:36] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:34:01] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:34:03] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:34:03] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:34:03] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:34:27] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:34:29] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:34:29] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:34:29] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:36:53] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:36:55] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:36:55] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:36:56] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:36:58] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:36:58] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:36:58] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:41:18] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:41:20] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:41:20] [INFO   ] [__main__]   生成测试集文件（固定种子，与训练时划分一致）...
+[2026-06-08 13:41:20] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:41:21] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:41:23] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:41:23] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:41:23] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:43:03] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:43:05] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:43:05] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:43:06] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:43:08] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:43:08] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:43:08] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:44:25] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:44:28] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:44:28] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:44:29] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:44:31] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:44:31] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:44:31] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:47:50] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:47:52] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:47:52] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:47:53] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:47:55] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:47:56] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:47:56] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:52:25] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:52:28] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:52:28] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:52:30] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:52:31] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:52:31] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:52:31] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 13:59:00] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:59:02] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:59:02] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:59:03] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 13:59:05] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 13:59:05] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 13:59:05] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 14:01:23] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 14:01:25] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 14:01:25] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 14:01:25] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 14:01:28] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 14:01:30] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 14:01:30] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 14:01:30] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 14:01:45] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 14:01:47] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 14:01:47] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 14:01:48] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 14:01:50] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 14:01:50] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 14:01:50] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 14:02:25] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 14:02:27] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 14:02:27] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 14:02:27] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 14:02:46] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 14:02:48] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 14:02:48] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 14:02:49] [INFO   ] [__main__] [加载] 从磁盘加载已训练模型...
+[2026-06-08 14:02:51] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 14:02:51] [INFO   ] [__main__]   已加载 10 个模型
+[2026-06-08 14:02:51] [WARNING] [werkzeug]  * Debugger is active!
+[2026-06-08 14:06:16] [INFO   ] [app] [加载] 从磁盘加载已训练模型...
+[2026-06-08 14:06:19] [WARNING] [tensorflow] TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[2026-06-08 14:06:19] [INFO   ] [app]   已加载 10 个模型
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader] 威斯康辛州乳腺癌数据集加载完成
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader]   样本总数: 569 | 特征数量: 30
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader]   类别分布: 恶性=212, 良性=357 (恶性占比: 37.3%)
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader] 威斯康辛州乳腺癌数据集加载完成
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader]   样本总数: 569 | 特征数量: 30
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader]   类别分布: 恶性=212, 良性=357 (恶性占比: 37.3%)
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader] 威斯康辛州乳腺癌数据集加载完成
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader]   样本总数: 569 | 特征数量: 30
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader]   类别分布: 恶性=212, 良性=357 (恶性占比: 37.3%)
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader] 数据划分完成: test_size=0.2, stratify=True
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader]   训练集: 455 样本 | 测试集: 114 样本
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader] 数据划分完成: test_size=0.2, stratify=True
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader]   训练集: 455 样本 | 测试集: 114 样本
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader] [预处理] standard 标准化完成
+[2026-06-08 14:06:19] [INFO   ] [src.data_loader] [预处理] standard 标准化完成
+[2026-06-08 14:06:19] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 14:06:19] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 14:06:19] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.00s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.00s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.01s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [随机森林 (RF)] 训练完成 (0.11s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.00s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [TestLR] 训练完成 (0.01s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [逻辑回归 (LR)] 训练完成 (0.01s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [K近邻 (KNN)] 训练完成 (0.00s)
+[2026-06-08 14:06:21] [INFO   ] [src.trainer]   [支持向量机 (SVM)] 训练完成 (0.01s)
